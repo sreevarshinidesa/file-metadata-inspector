@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>File Metadata Inspector</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/exif-js"></script>
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<div class="header">
+
+<h1>🔍 File Metadata Inspector</h1>
+
+<p>
+Analyze images and PDFs instantly.
+Extract file details, dimensions and EXIF information.
+</p>
+
+
+<button id="themeBtn">🌙 Dark Mode</button>
+
+</div>
+
+
+
+<div class="upload-box" id="dropArea">
+
+<h2>📂 Drop your file here</h2>
+
+<p>or</p>
+
+<input type="file" id="fileInput" accept="image/*,.pdf">
+
+</div>
+
+
+
+<img id="preview">
+
+
+
+<div class="grid">
+
+
+<div class="card">
+
+<h2>📄 File Information</h2>
+
+<p>Name:
+<span id="fileName">-</span>
+</p>
+
+
+<p>Size:
+<span id="fileSize">-</span>
+</p>
+
+
+<p>Type:
+<span id="fileType">-</span>
+</p>
+
+
+<p>Modified:
+<span id="modifiedDate">-</span>
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h2>🖼 Image Details</h2>
+
+
+<p>Width:
+<span id="width">-</span>
+</p>
+
+
+<p>Height:
+<span id="height">-</span>
+</p>
+
+
+</div>
+
+
+
+
+<div class="card">
+
+
+<h2>📷 Camera Details</h2>
+
+
+<p>Make:
+<span id="make">-</span>
+</p>
+
+
+<p>Model:
+<span id="model">-</span>
+</p>
+
+
+<p>Date Taken:
+<span id="dateTaken">-</span>
+</p>
+
+
+<p>GPS:
+<span id="gps">-</span>
+</p>
+
+
+</div>
+
+
+</div>
+
+
+
+<button id="downloadBtn">
+⬇ Download Metadata JSON
+</button>
+
+
+
+</div>
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
